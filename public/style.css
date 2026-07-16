@@ -1,0 +1,96 @@
+:root {
+  --primary-colour: #2f6f3e;
+  --secondary-colour: #eef6ea;
+  --background-colour: #f3f7f0;
+  --text-colour: #1f2d1f;
+  --white: #ffffff;
+
+  --header-padding: 2rem;
+  --main-padding: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background-colour);
+  color: var(--text-colour);
+  font-size: clamp(0.8rem, 2.5vw, 1rem);
+}
+
+header {
+  background: var(--primary-colour);
+  color: var(--white);
+  text-align: center;
+  padding: var(--header-padding) var(--main-padding) 0;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 20px;
+}
+
+#logo {
+  position: absolute;
+  left: clamp(0.5rem, 3vw, 1.25rem);
+  width: clamp(3rem, 12vw, 5rem);
+  height: auto;
+}
+
+header h1 {
+  font-size: 2.2rem;
+}
+
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+.nav-tabs {
+  display: flex;
+  border-bottom: none;
+}
+
+.nav-item {
+  flex: 1;                      /* Equal share */
+  text-align: center;
+}
+
+.nav-link {
+  width: 100%;
+}
+
+.nav-tabs .nav-link {
+  color: var(--white);
+}
+
+.nav-tabs .nav-link.active {
+  background-color: var(--secondary-colour);
+  border-color: #dee2e6 #dee2e6 var(--secondary-colour);
+  color: black;
+}
+
+#saveFarmBtn {                  /* Save Button */
+    margin-top: 2rem;
+}
+
+.chart-container {              /* Chart */ 
+    position: relative;
+    width: 100%;
+    height: clamp(18rem, 65vw, 32rem);
+}
+
+.form-control {
+    width: clamp(12rem, 50vw, 40rem);
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
